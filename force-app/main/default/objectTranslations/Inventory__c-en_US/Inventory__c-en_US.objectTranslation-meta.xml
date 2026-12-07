@@ -9,4 +9,12 @@
         <value>Inventories</value>
     </caseValues>
     <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Inventory quantity cannot be negative. --></errorMessage>
+        <name>Inventory_Negative_Quantity</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Reserved quantity cannot be negative. --></errorMessage>
+        <name>Inventory_Negative_Reserved_Quantity</name>
+    </validationRules>
 </CustomObjectTranslation>

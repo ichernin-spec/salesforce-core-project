@@ -101,8 +101,10 @@
         <members>Contact.Level__c</members>
         <members>Goal.OrigGoalId__c</members>
         <members>Inventory__c.Available_Quantity_c__c</members>
+        <members>Inventory__c.Low_Stock__c</members>
         <members>Inventory__c.Product__c</members>
         <members>Inventory__c.Quantity__c</members>
+        <members>Inventory__c.Reorder_Level__c</members>
         <members>Inventory__c.Reorder_Level_c__c</members>
         <members>Inventory__c.Reserved_Quantity_c__c</members>
         <members>Inventory__c.Warehouse__c</members>
@@ -1784,6 +1786,11 @@
         <members>Case_Record_Page</members>
         <members>Your_Bike_Selection</members>
         <name>UiViewDefinition</name>
+    </types>
+    <types>
+        <members>Inventory__c.Inventory_Negative_Quantity</members>
+        <members>Inventory__c.Inventory_Negative_Reserved_Quantity</members>
+        <name>ValidationRule</name>
     </types>
     <types>
         <members>Account.Billing</members>

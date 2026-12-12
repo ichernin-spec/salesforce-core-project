@@ -1,0 +1,103 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef1"
+            },
+            "Name": "AAA",
+            "Product__c": "@Product2Ref22",
+            "Warehouse__c": "London",
+            "Quantity__c": 234,
+            "Reserved_Quantity__c": 245,
+            "Reorder_Level__c": 123,
+            "Inventory_Key__c": "01tbm00000VqQkYAAV|London"
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef2"
+            },
+            "Name": "AeroShell Helmet - Berlin",
+            "Product__c": "@Product2Ref1",
+            "Warehouse__c": "Berlin",
+            "Quantity__c": 12,
+            "Reserved_Quantity__c": 4,
+            "Reorder_Level__c": 15
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef3"
+            },
+            "Name": "BK-TYR-700",
+            "Product__c": "@Product2Ref11",
+            "Warehouse__c": "Berlin",
+            "Quantity__c": 234,
+            "Reserved_Quantity__c": 23,
+            "Reorder_Level__c": 12,
+            "Inventory_Key__c": "01tbm00000VqQkbAAF|Berlin"
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef4"
+            },
+            "Name": "GripMax Tyre - London",
+            "Product__c": "@Product2Ref11",
+            "Warehouse__c": "London",
+            "Quantity__c": 100,
+            "Reserved_Quantity__c": 10,
+            "Reorder_Level__c": 25
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef5"
+            },
+            "Name": "GripMax Tyre - London",
+            "Product__c": "@Product2Ref11",
+            "Warehouse__c": "London",
+            "Quantity__c": 233,
+            "Reserved_Quantity__c": 233,
+            "Reorder_Level__c": 232,
+            "Inventory_Key__c": "01tbm00000VqQkbAAF|London"
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef6"
+            },
+            "Name": "NightRide Lights - London",
+            "Product__c": "@Product2Ref16",
+            "Warehouse__c": "London",
+            "Quantity__c": 25,
+            "Reserved_Quantity__c": 20,
+            "Reorder_Level__c": 10
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef7"
+            },
+            "Name": "Trailblazer 29 - Berlin",
+            "Product__c": "@Product2Ref21",
+            "Warehouse__c": "Berlin",
+            "Quantity__c": 40,
+            "Reserved_Quantity__c": 5,
+            "Reorder_Level__c": 10
+        },
+        {
+            "attributes": {
+                "type": "Inventory__c",
+                "referenceId": "Inventory__cRef8"
+            },
+            "Name": "Velocity Pro - Frankfurt",
+            "Product__c": "@Product2Ref22",
+            "Warehouse__c": "Frankfurt",
+            "Quantity__c": 18,
+            "Reserved_Quantity__c": 3,
+            "Reorder_Level__c": 6
+        }
+    ]
+}

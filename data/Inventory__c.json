@@ -1,0 +1,69 @@
+{
+	"records": [
+		{
+			"attributes": {
+				"type": "Inventory__c",
+				"referenceId": "Inventory_BikeMtb"
+			},
+			"Name": "Trailblazer 29 - Berlin",
+			"Product__c": "@Product2_BikeMtb",
+			"Warehouse__c": "Berlin",
+			"Quantity__c": 40,
+			"Reserved_Quantity_c__c": 5,
+			"Reorder_Level_c__c": 10,
+			"Reorder_Level__c": 10
+		},
+		{
+			"attributes": {
+				"type": "Inventory__c",
+				"referenceId": "Inventory_BikeRoad"
+			},
+			"Name": "Velocity Pro - Frankfurt",
+			"Product__c": "@Product2_BikeRoad",
+			"Warehouse__c": "Frankfurt",
+			"Quantity__c": 18,
+			"Reserved_Quantity_c__c": 3,
+			"Reorder_Level_c__c": 6,
+			"Reorder_Level__c": 6
+		},
+		{
+			"attributes": {
+				"type": "Inventory__c",
+				"referenceId": "Inventory_Helmet"
+			},
+			"Name": "AeroShell Helmet - Berlin",
+			"Product__c": "@Product2_Helmet",
+			"Warehouse__c": "Berlin",
+			"Quantity__c": 12,
+			"Reserved_Quantity_c__c": 4,
+			"Reorder_Level_c__c": 15,
+			"Reorder_Level__c": 15
+		},
+		{
+			"attributes": {
+				"type": "Inventory__c",
+				"referenceId": "Inventory_LightSet"
+			},
+			"Name": "NightRide Lights - London",
+			"Product__c": "@Product2_LightSet",
+			"Warehouse__c": "London",
+			"Quantity__c": 25,
+			"Reserved_Quantity_c__c": 20,
+			"Reorder_Level_c__c": 10,
+			"Reorder_Level__c": 10
+		},
+		{
+			"attributes": {
+				"type": "Inventory__c",
+				"referenceId": "Inventory_Tyre"
+			},
+			"Name": "GripMax Tyre - London",
+			"Product__c": "@Product2_Tyre",
+			"Warehouse__c": "London",
+			"Quantity__c": 100,
+			"Reserved_Quantity_c__c": 10,
+			"Reorder_Level_c__c": 25,
+			"Reorder_Level__c": 25
+		}
+	]
+}

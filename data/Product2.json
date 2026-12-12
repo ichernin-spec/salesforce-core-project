@@ -1,0 +1,64 @@
+{
+	"records": [
+		{
+			"attributes": {
+				"type": "Product2",
+				"referenceId": "Product2_BikeMtb"
+			},
+			"Name": "Trailblazer 29 Mountain Bike",
+			"ProductCode": "BK-MTB-29",
+			"StockKeepingUnit": "BK-MTB-29",
+			"Description": "Hardtail mountain bike with 29 inch wheels and air fork.",
+			"QuantityUnitOfMeasure": "Each",
+			"IsActive": true
+		},
+		{
+			"attributes": {
+				"type": "Product2",
+				"referenceId": "Product2_BikeRoad"
+			},
+			"Name": "Velocity Pro Road Bike",
+			"ProductCode": "BK-ROAD-54",
+			"StockKeepingUnit": "BK-ROAD-54",
+			"Description": "Carbon frame road bike, 54cm, with 22 speed groupset.",
+			"QuantityUnitOfMeasure": "Each",
+			"IsActive": true
+		},
+		{
+			"attributes": {
+				"type": "Product2",
+				"referenceId": "Product2_Helmet"
+			},
+			"Name": "AeroShell Helmet",
+			"ProductCode": "BK-HLM-01",
+			"StockKeepingUnit": "BK-HLM-01",
+			"Description": "Ventilated road helmet with MIPS liner.",
+			"QuantityUnitOfMeasure": "Each",
+			"IsActive": true
+		},
+		{
+			"attributes": {
+				"type": "Product2",
+				"referenceId": "Product2_LightSet"
+			},
+			"Name": "NightRide LED Light Set",
+			"ProductCode": "BK-LGT-200",
+			"StockKeepingUnit": "BK-LGT-200",
+			"Description": "Rechargeable front and rear LED light set, 200 lumen.",
+			"QuantityUnitOfMeasure": "Each",
+			"IsActive": true
+		},
+		{
+			"attributes": {
+				"type": "Product2",
+				"referenceId": "Product2_Tyre"
+			},
+			"Name": "GripMax All Season Tyre",
+			"ProductCode": "BK-TYR-700",
+			"StockKeepingUnit": "BK-TYR-700",
+			"Description": "700x32c puncture resistant all season tyre.",
+			"QuantityUnitOfMeasure": "Each",
+			"IsActive": true
+		}
+	]
+}

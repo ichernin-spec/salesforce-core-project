@@ -1,0 +1,14 @@
+[
+	{
+		"sobject": "Product2",
+		"files": [
+			"Product2.json"
+		]
+	},
+	{
+		"sobject": "Inventory__c",
+		"files": [
+			"Inventory__c.json"
+		]
+	}
+]

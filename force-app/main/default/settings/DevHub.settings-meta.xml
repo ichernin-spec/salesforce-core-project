@@ -9,6 +9,8 @@
     <enableDevOpsCenterGA>false</enableDevOpsCenterGA>
     <enableDevopsCenterMigrationPref>false</enableDevopsCenterMigrationPref>
     <enableDevopsTestingPref>true</enableDevopsTestingPref>
-    <enableScratchOrgManagementPref>false</enableScratchOrgManagementPref>
+    <enablePackaging2>false</enablePackaging2>
+    <enableScratchOrgManagementPref>true</enableScratchOrgManagementPref>
+    <enableScratchOrgSnapshotPref>false</enableScratchOrgSnapshotPref>
     <enableShapeExportPref>false</enableShapeExportPref>
 </DevHubSettings>

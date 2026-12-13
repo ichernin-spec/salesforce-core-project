@@ -1,0 +1,10 @@
+{
+    "orgName": "Commerce OMS CI",
+    "edition": "Developer",
+    "features": [],
+    "settings": {
+        "lightningExperienceSettings": {
+            "enableS1DesktopEnabled": true
+        }
+    }
+}

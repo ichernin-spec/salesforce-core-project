@@ -13,15 +13,6 @@
         <name>Your_Bike_Selection</name>
     </customTabs>
     <flowDefinitions>
-        <flows>
-            <customErrorMessages>
-                <developerName>Duplicate_Inventory_Error</developerName>
-                <field>Warehouse__c</field>
-            </customErrorMessages>
-        </flows>
-        <fullName>Inventory_duplication_detection</fullName>
-    </flowDefinitions>
-    <flowDefinitions>
         <flows/>
         <fullName>sfdc_default_ReportExport_Protection_Flow</fullName>
     </flowDefinitions>

@@ -136,4 +136,8 @@
         <name>Commerce_OMS</name>
         <type>CustomApplication</type>
     </appMenuItems>
+    <appMenuItems>
+        <name>DEVHUB_yebljxuheusd3b3coix1</name>
+        <type>ConnectedApp</type>
+    </appMenuItems>
 </AppMenu>

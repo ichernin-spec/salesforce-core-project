@@ -2,7 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Reorder_Level__c</fullName>
     <externalId>false</externalId>
-    <label>Reorder_Level</label>
+    <label>Reorder Level</label>
     <precision>18</precision>
     <required>false</required>
     <scale>0</scale>

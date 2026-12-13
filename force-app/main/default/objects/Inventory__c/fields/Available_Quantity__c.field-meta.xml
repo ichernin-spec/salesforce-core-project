@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>Available_Quantity_c__c</fullName>
+    <fullName>Available_Quantity__c</fullName>
     <externalId>false</externalId>
-    <formula>Quantity__c -  Reserved_Quantity_c__c</formula>
+    <formula>Quantity__c -  Reserved_Quantity__c</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
-    <label>Available_Quantity__c</label>
+    <label>Available Quantity</label>
     <precision>18</precision>
     <required>false</required>
     <scale>2</scale>

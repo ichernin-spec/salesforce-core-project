@@ -8,6 +8,13 @@
         <plural>true</plural>
         <value>Inventories</value>
     </caseValues>
+    <layouts>
+        <layout>Inventory Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
     <startsWith>Consonant</startsWith>
     <validationRules>
         <errorMessage><!-- Inventory quantity cannot be negative. --></errorMessage>

@@ -2,7 +2,7 @@
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Inventory_Negative_Reserved_Quantity</fullName>
     <active>true</active>
-    <errorConditionFormula>Reserved_Quantity_c__c &lt; 0</errorConditionFormula>
-    <errorDisplayField>Reserved_Quantity_c__c</errorDisplayField>
+    <errorConditionFormula>Reserved_Quantity__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Reserved_Quantity__c</errorDisplayField>
     <errorMessage>Reserved quantity cannot be negative.</errorMessage>
 </ValidationRule>

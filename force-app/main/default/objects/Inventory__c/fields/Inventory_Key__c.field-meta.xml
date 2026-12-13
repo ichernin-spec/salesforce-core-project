@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>Reorder_Level_c__c</fullName>
+    <fullName>Inventory_Key__c</fullName>
+    <caseSensitive>false</caseSensitive>
     <externalId>false</externalId>
-    <label>Reorder_Level__c</label>
-    <precision>18</precision>
+    <label>Inventory Key</label>
+    <length>255</length>
     <required>false</required>
-    <scale>0</scale>
     <trackTrending>false</trackTrending>
-    <type>Number</type>
-    <unique>false</unique>
+    <type>Text</type>
+    <unique>true</unique>
 </CustomField>

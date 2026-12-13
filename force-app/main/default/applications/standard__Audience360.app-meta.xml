@@ -38,5 +38,7 @@
     <tabs>standard-DataObjSecondaryIndex</tabs>
     <tabs>standard-SemanticContext</tabs>
     <tabs>standard-KnowledgeSpace</tabs>
+    <tabs>standard-AgentContextEngine</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>

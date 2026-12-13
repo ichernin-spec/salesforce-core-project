@@ -100,13 +100,13 @@
         <members>Contact.Languages__c</members>
         <members>Contact.Level__c</members>
         <members>Goal.OrigGoalId__c</members>
-        <members>Inventory__c.Available_Quantity_c__c</members>
+        <members>Inventory__c.Available_Quantity__c</members>
+        <members>Inventory__c.Inventory_Key__c</members>
         <members>Inventory__c.Low_Stock__c</members>
         <members>Inventory__c.Product__c</members>
         <members>Inventory__c.Quantity__c</members>
         <members>Inventory__c.Reorder_Level__c</members>
-        <members>Inventory__c.Reorder_Level_c__c</members>
-        <members>Inventory__c.Reserved_Quantity_c__c</members>
+        <members>Inventory__c.Reserved_Quantity__c</members>
         <members>Inventory__c.Warehouse__c</members>
         <members>Lead.CurrentGenerators__c</members>
         <members>Lead.NumberofLocations__c</members>

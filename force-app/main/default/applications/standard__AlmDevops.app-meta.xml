@@ -13,5 +13,6 @@
     <tabs>standard-DevopsPipeline</tabs>
     <tabs>standard-WorkItem</tabs>
     <tabs>standard-DevopsActivityLog</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>

@@ -9,8 +9,12 @@
     <navType>Console</navType>
     <tabs>standard-WorkbenchHome</tabs>
     <tabs>standard-TestSuite</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
     <workspaceConfig>
+        <mappings>
+            <tab>Inventory__c</tab>
+        </mappings>
         <mappings>
             <tab>standard-TestSuite</tab>
         </mappings>

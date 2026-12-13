@@ -19,6 +19,7 @@
     <tabs>standard-Pricebook2</tabs>
     <tabs>standard-Order</tabs>
     <tabs>standard-Task</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>Commerce_OMS_UtilityBar</utilityBar>
 </CustomApplication>

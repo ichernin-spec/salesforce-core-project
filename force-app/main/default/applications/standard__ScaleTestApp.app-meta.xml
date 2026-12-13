@@ -9,5 +9,6 @@
     <label>ScaleTestApp</label>
     <navType>Standard</navType>
     <tabs>standard-ScaleTestOverview</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>

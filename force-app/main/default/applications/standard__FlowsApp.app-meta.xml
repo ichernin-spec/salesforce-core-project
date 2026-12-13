@@ -16,6 +16,7 @@
     <tabs>standard-ActionHub</tabs>
     <tabs>standard-FlowLogs</tabs>
     <tabs>standard-Tags</tabs>
+    <tabs>Inventory__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>FlowsApp_UtilityBar</utilityBar>
 </CustomApplication>

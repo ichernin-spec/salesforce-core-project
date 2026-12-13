@@ -44,13 +44,26 @@ jobs:
 
       - name: Authenticate Dev Hub
         env:
-          SFDX_AUTH_URL: ${{ secrets.SFDX_AUTH_URL }}
+            SFDX_AUTH_URL: ${{ secrets.SFDX_AUTH_URL }}
         run: |
-          printf '%s' "$SFDX_AUTH_URL" | \
+            set -euo pipefail
+
+            if [ -z "$SFDX_AUTH_URL" ]; then
+               echo "Error: SFDX_AUTH_URL secret is empty"
+            exit 1
+            fi
+
+            AUTH_FILE=$(mktemp)
+            chmod 600 "$AUTH_FILE"
+
+            trap 'rm -f "$AUTH_FILE"' EXIT
+
+            printf '%s' "$SFDX_AUTH_URL" > "$AUTH_FILE"
+
             sf org login sfdx-url \
-              --sfdx-url-stdin \
-              --alias dev-hub \
-              --set-default-dev-hub
+                --sfdx-url-file "$AUTH_FILE" \
+                --alias dev-hub \
+                --set-default-dev-hub
 
       - name: Create Scratch Org
         id: scratch
